@@ -1,0 +1,20 @@
+
+# Streamlit Web 框架
+streamlit>=1.28.0
+
+# spaCy 依存句法分析
+spacy>=3.7.0
+
+# benepar 成分句法分析 (Berkeley Neural Parser)
+benepar[torch]>=0.2.0
+torch>=2.0.0
+
+# svgling 用于渲染成分句法树为 SVG
+svgling>=0.4.0
+
+# nltk 用于处理句法树
+nltk>=3.8.0
+
+# pandas 用于数据展示
+pandas>=2.0.0
+
