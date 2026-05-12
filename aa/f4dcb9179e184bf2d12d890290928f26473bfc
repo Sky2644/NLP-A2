@@ -1,0 +1,57 @@
+requirements.txt
+  21216fad73313494 7 gitai:{"mixed_line_ranges":[],"operations":[{"operation_id":"6a0355817f8beb2898e7b0ae","tool_type":"agent","tool_id":"SearchReplace","line_ranges":[{"Single":7}]}]}
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.3.4",
+  "base_commit_sha": "aaf4dcb9179e184bf2d12d890290928f26473bfc",
+  "prompts": {
+    "21216fad73313494": {
+      "agent_id": {
+        "tool": "trae",
+        "id": "6a0351ca7f8beb2898e7b027",
+        "model": "gemini-3.1-pro__dev"
+      },
+      "human_author": "Sky2644 <Sky2644@users.noreply.github.com>",
+      "messages": [],
+      "total_additions": 1,
+      "total_deletions": 0,
+      "accepted_lines": 1,
+      "overriden_lines": 0
+    }
+  },
+  "attestation_metadata": {
+    "requirements.txt": [
+      {
+        "hash": "21216fad73313494",
+        "line_ranges": [
+          {
+            "Single": 7
+          }
+        ],
+        "mixed_line_ranges": [],
+        "operations": [
+          {
+            "operation_id": "6a0355817f8beb2898e7b0ae",
+            "tool_type": "agent",
+            "tool_id": "SearchReplace",
+            "line_ranges": [
+              {
+                "Single": 7
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "remote_transcripts": {
+    "21216fad73313494": {
+      "tool": "trae",
+      "conversation_id": "6a0351ca7f8beb2898e7b027",
+      "session_id": "6a0351ca7f8beb2898e7b027",
+      "status": "remote_only",
+      "message": "Remote transcript resolution is not implemented yet for TRAE prompts."
+    }
+  }
+}
