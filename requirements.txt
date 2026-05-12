@@ -4,6 +4,7 @@ streamlit>=1.28.0
 
 # spaCy 依存句法分析
 spacy>=3.7.0
+https://github.com/explosion/spacy-models/releases/download/en_core_web_sm-3.8.0/en_core_web_sm-3.8.0-py3-none-any.whl
 
 # benepar 成分句法分析 (Berkeley Neural Parser)
 benepar[torch]>=0.2.0
